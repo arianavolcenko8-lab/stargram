@@ -1,0 +1,6 @@
+{
+  "name": "StarGram",
+  "description": "Социальная сеть по вселенной Jujutsu Kaisen с лентой публикаций, сторис, профилями 7 персонажей и личными/групповыми AI-чатами на базе Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

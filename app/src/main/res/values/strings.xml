@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">StarGram</string>
+    <string name="nav_feed">Лента</string>
+    <string name="nav_characters">Маги</string>
+    <string name="nav_chats">Чаты</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="create_post_title">Новая публикация</string>
+    <string name="create_group_title">Создать групповой чат</string>
+    <string name="send_message_hint">Написать сообщение…</string>
+    <string name="story_reply_hint">Ответить на сторис…</string>
+    <string name="error_ai_timeout">Персонаж не ответил за 60 секунд. Попробуйте снова.</string>
+    <string name="error_ai_generic">Не удалось получить ответ от Gemini AI.</string>
+    <string name="clear_chat_history">Очистить историю чата</string>
+    <string name="retry_action">Повторить</string>
+</resources>
